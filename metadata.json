@@ -1,0 +1,6 @@
+{
+  "name": "BookSwap & Essentials - Used Books & Campus Essentials",
+  "description": "Real-time online marketplace to buy, sell, and trade used textbooks, literature, and student essentials with instant chat and wishlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
